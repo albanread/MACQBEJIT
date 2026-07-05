@@ -1,0 +1,10 @@
+# Build artifacts
+target/
+*.o
+*.a
+
+# macOS
+.DS_Store
+
+# Editor
+*.swp
